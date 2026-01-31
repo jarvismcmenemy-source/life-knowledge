@@ -1,0 +1,26 @@
+[
+  {
+    "id": "valo-001",
+    "fact": "AI consulting studio focused on implementation, not just strategy",
+    "category": "context",
+    "timestamp": "2025-01-01",
+    "source": "businesses/valo-studios/MEMORY.md",
+    "status": "active",
+    "supersededBy": null,
+    "relatedEntities": ["areas/people/chris-mcmenemy"],
+    "lastAccessed": "2026-01-31",
+    "accessCount": 25
+  },
+  {
+    "id": "valo-002",
+    "fact": "Website: valostudios.com - 'The AI Studio for Future-Driven Businesses'",
+    "category": "status",
+    "timestamp": "2025-01-01",
+    "source": "businesses/valo-studios/MEMORY.md",
+    "status": "active",
+    "supersededBy": null,
+    "relatedEntities": [],
+    "lastAccessed": "2026-01-31",
+    "accessCount": 8
+  }
+]

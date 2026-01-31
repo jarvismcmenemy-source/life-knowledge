@@ -1,0 +1,74 @@
+[
+  {
+    "id": "chris-001",
+    "fact": "Serial entrepreneur with background in maritime compliance (Cleanship Solutions)",
+    "category": "context",
+    "timestamp": "2025-01-01",
+    "source": "USER.md",
+    "status": "active",
+    "supersededBy": null,
+    "relatedEntities": ["areas/companies/cleanship-solutions"],
+    "lastAccessed": "2026-01-31",
+    "accessCount": 15
+  },
+  {
+    "id": "chris-002",
+    "fact": "Founded VALO Studios - AI consulting studio helping businesses embed AI",
+    "category": "milestone",
+    "timestamp": "2025-01-01",
+    "source": "USER.md",
+    "status": "active",
+    "supersededBy": null,
+    "relatedEntities": ["areas/companies/valo-studios"],
+    "lastAccessed": "2026-01-31",
+    "accessCount": 42
+  },
+  {
+    "id": "chris-003",
+    "fact": "Building personal brand ChrisMc with focus on entrepreneurship, AI, and scaling",
+    "category": "status",
+    "timestamp": "2025-01-01",
+    "source": "USER.md",
+    "status": "active",
+    "supersededBy": null,
+    "relatedEntities": ["areas/companies/chrismc"],
+    "lastAccessed": "2026-01-31",
+    "accessCount": 28
+  },
+  {
+    "id": "chris-004",
+    "fact": "Goal: Scale to significant MRR and relocate to Florida within 18-20 months",
+    "category": "preference",
+    "timestamp": "2025-01-01",
+    "source": "USER.md",
+    "status": "active",
+    "supersededBy": null,
+    "relatedEntities": [],
+    "lastAccessed": "2026-01-31",
+    "accessCount": 12
+  },
+  {
+    "id": "chris-005",
+    "fact": "Working style: One-man business with AI leverage, expects proactive execution",
+    "category": "preference",
+    "timestamp": "2025-01-01",
+    "source": "USER.md",
+    "status": "active",
+    "supersededBy": null,
+    "relatedEntities": [],
+    "lastAccessed": "2026-01-31",
+    "accessCount": 35
+  },
+  {
+    "id": "chris-006",
+    "fact": "Communication: Direct, efficiency-focused, values action over discussion",
+    "category": "preference",
+    "timestamp": "2026-01-31",
+    "source": "session-observation",
+    "status": "active",
+    "supersededBy": null,
+    "relatedEntities": [],
+    "lastAccessed": "2026-01-31",
+    "accessCount": 8
+  }
+]
